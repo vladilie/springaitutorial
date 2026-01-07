@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.agent.tutorial.AiControllerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-01-06T08:31:46.307Z" hostname="ENLW5G2CJX7J" time="0.209">
+  <properties/>
+  <testcase name="chatReturnsGeneratedAnswerForKevinQuery()" classname="com.agent.tutorial.AiControllerTest" time="0.209"/>
+  <system-out><![CDATA[2026-01-06 10:31:46.513 INFO  [Test worker] com.agent.tutorial.AiController - Sending query to AI: Who is Kevin from Home Alone?
+2026-01-06 10:31:46.515 INFO  [Test worker] com.agent.tutorial.AiController - AI response: Kevin McCallister is the clever, mischievous kid left home alone in the Home Alone films.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
